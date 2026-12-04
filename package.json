@@ -1,0 +1,18 @@
+{
+  "name": "ips-guru-smp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IPS Guru SMP – master perangkat ajar IPS Fase D (VII–IX). Dikembangkan oleh MHRN_KI.",
+  "scripts": {
+    "data": "python3 scripts/build_data.py",
+    "icons": "python3 scripts/make_icons.py"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}
